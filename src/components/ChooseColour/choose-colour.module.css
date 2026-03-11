@@ -1,0 +1,14 @@
+.blue {
+    background-color: blue;
+    flex: 0 0 30%;
+}
+
+.green {
+    background-color: green;
+    flex: 0 0 30%;
+}
+
+.orange {
+    background-color: orange;
+    flex: 0 0 30%;
+}

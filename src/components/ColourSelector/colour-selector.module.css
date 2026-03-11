@@ -1,0 +1,15 @@
+.blue {
+    background-color: blue;
+}
+
+.green {
+    background-color: green;
+}
+
+.orange {
+    background-color: orange;
+}
+.choiceContainer {
+    display: flex;
+    justify-content: space-evenly;
+}

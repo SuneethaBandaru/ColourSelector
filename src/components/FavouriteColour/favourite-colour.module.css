@@ -1,0 +1,10 @@
+.favouriteColour {
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 48px;
+}
+
+.result {
+    font-size: 4rem;
+}

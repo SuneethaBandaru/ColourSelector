@@ -1,0 +1,32 @@
+.header {
+    background-color: #c8e0f4;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.pageTitle {
+    color: #031927;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 4rem;
+    margin: 0;
+    text-align: center;
+}
+
+.subTitle {
+    color: #031927;
+    font-size: 2rem;
+ }
+
+.button {
+    background-color: #508aa8;
+    border: 1px solid #031927;
+    border-radius: 10px;
+    color: #ba1200;
+    cursor: pointer;
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 16px auto 0;
+    padding: 16px;
+}
